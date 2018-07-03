@@ -1,3 +1,5 @@
+Cloudcast is a clone of Mixcloud, an online music streaming web application. Users can upload and listen to radio shows and DJ mixes.
+
 # MVP List
 
 ### 1. Hosting on Heroku
@@ -19,3 +21,8 @@
 * Audio playback button and link to DJ profile
 * Option to upload theme image and/or tracklisting
 * Option to tag shows with genre category hashtags
+### Bonuses:
+* Song metadata displayed in progress bar during audio playback
+* Show favorites, comments, and stats
+* Following other users
+* Option to repost other user's shows
