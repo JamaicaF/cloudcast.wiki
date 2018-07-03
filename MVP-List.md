@@ -14,8 +14,8 @@
 * Playback progress bar is consistently displayed at bottom of page
 ### 6. User/DJ profile pages
 * Displays all of the user's uploaded shows
-* Option to upload a profile picture, personalized header image, bio description and location
+* Option to add profile picture, personalized header image, location and/or bio description
 ### 7. Cloudcast pages
 * Audio playback button and link to DJ profile
-* Option to upload theme image and tracklisting
+* Option to upload theme image and/or tracklisting
 * Option to tag shows with genre category hashtags
