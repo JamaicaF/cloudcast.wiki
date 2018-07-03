@@ -1,0 +1,21 @@
+# MVP List
+
+### 1. Hosting on Heroku
+### 2. A production README 
+### 3. New account creation, login, and guest/demo login
+* Users can sign up, sign in, and log out
+* Users cannot upload content or otherwise contribute without logging in
+### 4. Cloudcast CRUD
+* Logged in users can upload long-format radio shows and DJ mixes
+* All users can play shows 
+* Logged in users can edit or delete their existing shows
+### 5. Continuous playback with progress bar
+* Audio playback continues as users navigate site
+* Playback progress bar is consistently displayed at bottom of page
+### 6. User/DJ profile pages
+* Displays all of the user's uploaded shows
+* Option to upload a profile picture, personalized header image, bio description and location
+### 7. Cloudcast pages
+* Audio playback button and link to DJ profile
+* Option to upload theme image and tracklisting
+* Option to tag shows with genre category hashtags
