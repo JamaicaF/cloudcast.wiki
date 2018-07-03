@@ -1,1 +1,1 @@
-# Component Hierarchy
+# React Component Hierarchy with Wireframes
