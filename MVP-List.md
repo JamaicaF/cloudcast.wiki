@@ -10,8 +10,8 @@
 * All users can play shows 
 * Logged in users can edit or delete their existing shows
 ### 5. Continuous playback with progress bar
-* Audio playback continues as users navigate site
-* Playback progress bar is consistently displayed at bottom of page
+* Uninterrupted audio playback as users navigate site
+* Playback progress bar consistently displayed at bottom of page
 ### 6. User/DJ profile pages
 * Displays all of the user's uploaded shows
 * Option to add profile picture, personalized header image, location and/or bio description
