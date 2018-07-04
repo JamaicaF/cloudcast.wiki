@@ -1,5 +1,6 @@
 # Component Hierarchy with Wireframes
 
+## Functional Component Heirarchy
 * Root 
   * App
     * NavBar
@@ -8,21 +9,32 @@
 _NavBar appears on every page. There is no document footer. 
 Playback progress bar pops up during first play, then persists throughout user session._
 
-## StartPage:
-**Components:** NavBar, Start container
+## NavBar
+* NavBarContainer
+  * Components:
+    * UploadButton, SessionContainer + SessionDropdown
+      * State: session    
+      
+## Session
+* SessionFormContainer
+  * Components:  
+    * SessionForm
+      * State: errors.login
 
-## Signup/Login Forms:
-**Components:**  SessionForm reused for signup and login
+_SessionForm reused for signup and login. All other components (including NavBar) are grayed out._
 
-_All other components are grayed out._
+## Cloudcasts:
+* MainPage + CloudcastIndexContainer
+  * State: cloudcasts, users
+  * Components: 
+    * CloudcastIndexItem
+      * State: cloudcasts[:id], users[:id]
 
-## NavBar: 
-**Components:** NavBarContainer, Navigation components, User dropdown menu
+## Cloudcast Show Page:
+**Components:** CloudcastContainer, Cloudcast header component, Cloudcast description component
 
-## Featured Cloudcasts Page:
-**Components:** FeaturedContainer, cloudcast components
-
-_Cloudcast components repeated for each listed show._
+## Cloudcast Playback Progress Bar:
+**Components:** ProgressBarContainer, Cloudcast image/info component, Progressbar component, Volume component
 
 ## User/DJ Profile Page:
 **Components:** UserProfileContainer, user header component, user bio component, user's cloudcast components
@@ -40,9 +52,5 @@ _User show components repeated for each listed show._
 
 _Form is reused for Cloudcast edits._
 
-## Cloudcast Show Page:
-**Components:** CloudcastContainer, Cloudcast header component, Cloudcast description component
 
-## Cloudcast Playback Progress Bar:
-**Components:** ProgressBarContainer, Cloudcast image/info component, Progressbar component, Volume component
 
