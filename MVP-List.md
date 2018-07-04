@@ -3,8 +3,8 @@ Cloudcast is a clone of Mixcloud, a music streaming web application. Users can u
 # MVP List
 
 ### 1. Hosting on Heroku
-### 2. A production README 
-### 3. New account creation, login, and guest/demo login
+### 2. Production README 
+### 3. New account creation and login
 * Users can sign up, sign in, and log out
 * Users cannot upload content or otherwise contribute without logging in
 ### 4. Cloudcast CRUD
