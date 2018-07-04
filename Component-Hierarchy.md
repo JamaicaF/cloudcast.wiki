@@ -30,27 +30,39 @@ _SessionForm reused for signup and login. All other components (including NavBar
     * CloudcastIndexItem
       * State: cloudcasts[:id], users[:id]
 
-## Cloudcast Show Page:
-**Components:** CloudcastContainer, Cloudcast header component, Cloudcast description component
+* CloudcastShowContainer
+  * State: cloudcasts[:id], users[:id]
+  * Components: 
+    * CloudcastHeader, CloudcastDescription
 
-## Cloudcast Playback Progress Bar:
-**Components:** ProgressBarContainer, Cloudcast image/info component, Progressbar component, Volume component
+* CloudcastPlaybackProgressBar
+  * State: cloudcasts[:id], users[:id]
+  * Components:
+    * CloudcastInfoItem, ProgressBar
 
-## User/DJ Profile Page:
-**Components:** UserProfileContainer, user header component, user bio component, user's cloudcast components
+* AudioUploadContainer
+  * State: cloudcasts[:id], users[:id]
+  * Components:
+    * AudioUploadForm
+      * State: errors.uploadForm
 
-_User show components repeated for each listed show._
-
-## Edit User Profile Form:
-**Components:** EditUserProfileContainer, EditUserProfileForm
-
-## Audio Upload Form:
-**Components:** AudioUploadContainer, AudioUploadForm
-
-## Audio Submission Form:
-**Components:** AudioSubmissionContainer, AudioSubmissionForm
+* AudioSubmissionContainer
+  * State: cloudcasts[:id], users[:id]
+  * Components: 
+    * AudioSubmissionForm
+      * State: errors.submissionForm
 
 _Form is reused for Cloudcast edits._
 
+## Users:
+* UserShowContainer
+  * State: cloudcasts[:id], users[:id]
+  * Components: 
+    * UserHeader, UserBio, UserCloudcastItem
+      * State: cloudcasts[:id], users[:id]
 
-
+* UserEditProfileContainer:
+  * State: session
+  * Components: 
+    * EditUserProfileForm
+      * State: errors.profileForm
