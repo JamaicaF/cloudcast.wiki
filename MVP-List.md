@@ -24,5 +24,6 @@ Cloudcast is a clone of Mixcloud, a music streaming web application. Users can u
 ### Bonuses:
 * Song metadata displayed in progress bar during audio playback
 * Show favorites, comments, and stats
+* Search users, genres, and shows
 * Following other users
-* Option to repost other user's shows
+* Reposting other user's shows
