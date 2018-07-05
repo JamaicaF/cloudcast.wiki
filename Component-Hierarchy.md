@@ -1,68 +1,68 @@
 # Component Hierarchy with Wireframes
 
 ## Functional Component Heirarchy
-* Root 
-  * App
-    * NavBar
-    * MainPage
+* `Root` 
+  * `App`
+    * `NavBar`
+    * `MainPage`
 
-_NavBar appears on every page. There is no document footer. 
-Playback progress bar pops up during first play, then persists throughout user session._
+`NavBar` appears on every page. There is no document footer. 
+`PlaybackProgressBar` pops up during first play, and persists throughout user session.
 
 ## NavBar
-* NavBarContainer
+* `NavBarContainer`
   * Components:
-    * UploadButton, SessionContainer + SessionDropdown
-      * State: session    
+    * `UploadButton`, `SessionContainer` + `SessionDropdown`
+      * State: `session`    
       
 ## Session
-* SessionFormContainer
+* `SessionFormContainer`
   * Components:  
-    * SessionForm
-      * State: errors.login
+    * `SessionForm`
+      * State: `errors.login`
 
-_SessionForm reused for signup and login. All other components (including NavBar) are grayed out._
+`SessionForm` reused for signup and login. All other components (including `NavBar`) are grayed out.
 
 ## Cloudcasts:
-* MainPage + CloudcastIndexContainer
-  * State: cloudcasts, users
+* `MainPage` + `CloudcastIndexContainer`
+  * State: `cloudcasts`, `users`
   * Components: 
-    * CloudcastIndexItem
-      * State: cloudcasts[:id], users[:id]
+    * `CloudcastIndexItem`
+      * State: `cloudcasts[:id]`, `users[:id]`
 
-* CloudcastShowContainer
-  * State: cloudcasts[:id], users[:id]
+* `CloudcastShowContainer`
+  * State: `cloudcasts[:id]`, `users[:id]`
   * Components: 
-    * CloudcastHeader, CloudcastDescription
+    * `CloudcastHeader`, `CloudcastDescription`
 
-* CloudcastPlaybackProgressBar
-  * State: cloudcasts[:id], users[:id]
+* `PlaybackProgressBar`
+  * State: `cloudcasts[:id]`, `users[:id]`
   * Components:
-    * CloudcastInfoItem, ProgressBar
+    * `CloudcastInfoItem`, `PlaybackItem`
 
-* AudioUploadContainer
-  * State: cloudcasts[:id], users[:id]
+* `AudioUploadContainer`
+  * State: `cloudcasts[:id]`, `users[:id]`
   * Components:
-    * AudioUploadForm
-      * State: errors.uploadForm
+    * `AudioUploadForm`
+      * State: `errors.uploadForm`
 
-* AudioSubmissionContainer
-  * State: cloudcasts[:id], users[:id]
+* `AudioSubmissionContainer`
+  * State: `cloudcasts[:id]`, `users[:id]`
   * Components: 
-    * AudioSubmissionForm
-      * State: errors.submissionForm
+    * `AudioSubmissionForm`
+      * State: `errors.submissionForm`
 
-_Form is reused for Cloudcast edits._
+`AudioSubmissionForm` is reused for Cloudcast edits.
 
 ## Users:
-* UserShowContainer
-  * State: cloudcasts[:id], users[:id]
+* `UserShowContainer`
+  * State: `cloudcasts[:id]`, `users[:id]`
   * Components: 
-    * UserHeader, UserBio, UserCloudcastItem
-      * State: cloudcasts[:id], users[:id]
+    * `UserHeader`, `UserBio`, `UserCloudcastItem`
+      * State: `cloudcasts[:id]`, `users[:id]`
 
-* UserEditProfileContainer:
-  * State: session
+* `UserEditProfileContainer`
+  * State: `session`
   * Components: 
-    * EditUserProfileForm
-      * State: errors.profileForm
+    * `EditUserProfileForm`
+      * State: `errors.profileForm`
