@@ -28,21 +28,22 @@
    users: {
      8: {
        id: 8, 
-       username: "blixab",
+       username: "LittleAnnieA",
        profile_img_url: "sample_profile_picture_url",
      },
      35: {
        id: 35, 
-       username: "LittleAnnieA",
+       username: "blixab",
        profile_img_url: "another_sample_profile_picture_url",
      },
    }
  },
  ui: {
-   currentTrack: 16
+   loading: true/false
  },
  errors: {
    login: ["Invalid username or password"],
    audioUploadForm: ["Invalid audio format"]
- }
+ },
+ session: { currentUserId: 67 }
 }
