@@ -30,16 +30,26 @@
        id: 8, 
        username: "LittleAnnieA",
        profile_img_url: "https://sample_profile_picture_url",
+       cover_img_url: "https://sample_cover_picture_url",
+       bio: "",
+       country: "United States",
+       city: "Brooklyn",
      },
      35: {
        id: 35, 
        username: "blixab",
        profile_img_url: "https://another_sample_profile_picture_url",
+       cover_img_url: "https://another_sample_cover_picture_url",
+       bio: "After making music for twenty-six years I can't pretend I don't know anything about it anymore.",
+       country: "United States",
+       city: "San Francisco",
      },
    }
  },
  ui: {
-   loading: true/false
+   loading: true/false,
+   current_show_id: 47,
+   elapsed_time: 47:36,
  },
  errors: {
    login: ["Invalid username or password"],
