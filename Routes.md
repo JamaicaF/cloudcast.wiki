@@ -21,13 +21,13 @@
 * `DELETE` `/api/cloudcasts/:id` - remove a cloudcast (cloudcast author only)
 ***
 ## Frontend Routes
+* `/` - splash page and cloudcast feed
 * `/:username/` - user profile
 * `/settings/profile/` - update user profile
 * `/:username/:title/` - cloudcast show
 * `/upload/` - create a new cloudcast
 * `/upload/:username/:title/edit/` - update a cloudcast
 
-Note: Splash page and Cloudcast feed rendered at cloudcast.com.
-Modal window for user signup and login.
+Note: Modal window for user signup and login.
 
 Usernames and cloudcast show titles are converted to "kebab-case" for frontend routing.
