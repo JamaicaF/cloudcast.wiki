@@ -30,10 +30,8 @@
 | `title`           | string       |not null      |
 | `user_id`         | integer      |not null, foreign key, indexed   | 
 | `audio_url`        | string       |not null      |
-| `audio_length`     | time       |not null      |
 | `show_img_url`    | string       |
 | `description`     | text         |
-| `genre_tag`       | string       |
 | `created_at`      | datetime     |not null  |
 | `updated_at`      | datetime     |not null  |
 * index on `user_id`
