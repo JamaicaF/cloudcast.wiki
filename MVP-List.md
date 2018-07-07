@@ -16,14 +16,13 @@ Cloudcast is a clone of Mixcloud, a music streaming web application. Users can u
 * Playback progress bar displayed at bottom of site for duration of user session
 ### 6. User/DJ profile pages
 * Displays all of the user's uploaded shows
-* Option to add profile picture, personalized header image, location and/or bio description
+* Option to add profile picture, personalized cover image, location and/or bio description
 ### 7. Cloudcast pages
 * Audio playback button and link to DJ profile
-* Option to upload theme image and/or tracklisting
-* Option to tag shows with genre category hashtags
+* Option to upload theme image and/or show description
 ### Bonuses:
+* Show metadata, comments, genre tags, favorites, and/or stats
 * Song metadata displayed in progress bar during audio playback
-* Show favorites, comments, and stats
-* Search users, genres, and shows
+* Search functionality
 * Following other users
 * Reposting other user's shows
