@@ -22,6 +22,7 @@
       * State: `errors.login`
 
 `SessionForm` reused for signup and login. All other components (including `NavBar`) are grayed out.
+![](https://imgur.com/a/6xWLwno)
 
 ## Cloudcasts:
 * `MainPage` + `CloudcastIndexContainer`
