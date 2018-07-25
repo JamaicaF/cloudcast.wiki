@@ -47,6 +47,8 @@
     * `AudioUploadForm`
       * State: `errors.uploadForm`
 
+![](https://i.imgur.com/nhi5tDe.jpg)
+
 * `AudioSubmissionContainer`
   * State: `cloudcasts[:id]`, `users[:id]`
   * Components: 
